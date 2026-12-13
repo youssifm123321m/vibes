@@ -5,18 +5,18 @@
 <meta name="claude:search" content="Portfolio website of Youssef Mahmoud, a high school student at STEM High School for Boys, 6th of October, Egypt. It presents five capstone engineering projects: a palm-midrib bascule bridge, a solar chimney power plant, an infrared spectrometer, a Koi aquaponic system and an AI smart pen. Each project has its own themed page with problem, solution, process, results and gallery.">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&family=Merriweather:wght@700&family=Bungee&family=Archivo+Black&family=Fraunces:wght@600;800&family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f5ef;--ink:#14181c;--a:#1d7a86;--b:#14181c;--soft:#e8e6db;--hl:#e0a526;--disp:'Bricolage Grotesque',system-ui,sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#f6f5ef;--ink:#14181c;--a:#000000;--b:#14181c;--soft:#ffffff;--hl:#e0a526;--disp:'Bricolage Grotesque',system-ui,sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-padding-top:calc(70px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:inherit}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--body);transition:background .4s,color .4s}
 h1,h2,h3{font-family:var(--disp);line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em}
-img{max-width:100%;display:block}a{color:inherit}
+img{max-width:100%;display:block}a{color:black;}
 .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:2px solid var(--a)}
 nav{display:flex;align-items:center;gap:6px;min-height:58px}
 nav .brand{font:800 18px var(--disp);text-decoration:none;margin-right:auto}
-nav a.l{font-size:14px;padding:6px 10px;border-radius:99px;text-decoration:none;white-space:nowrap}
+nav a.l{font-size:14px;padding:6px 10px;border-radius:0px;text-decoration:none;white-space:nowrap}
 nav a.l:hover,nav a.on{background:var(--a);color:#fff}
 #menu{display:none;background:none;border:2px solid var(--a);border-radius:8px;padding:6px 10px;font:inherit;color:inherit}
 @media(max-width:900px){#menu{display:block}nav .links{display:none;position:absolute;top:58px;left:0;right:0;background:var(--bg);flex-direction:column;padding:10px 22px;border-bottom:2px solid var(--a)}nav .links.open{display:flex}}
@@ -25,7 +25,7 @@ nav a.l:hover,nav a.on{background:var(--a);color:#fff}
 .hero{padding:64px 0 48px}.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
 .hero h1{font-size:clamp(38px,6vw,68px);font-weight:800}
 .hero p{max-width:52ch}
-.btn{display:inline-block;background:var(--a);color:#fff;border:0;border-radius:10px;padding:12px 20px;font:500 16px var(--body);text-decoration:none;cursor:pointer}
+.btn{display:inline-block;background:var(--a);color:#fff;border:0;border-radius:0px;padding:12px 20px;font:500 16px var(--body);text-decoration:none;cursor:pointer}
 .btn.o{background:none;color:var(--ink);border:2px solid var(--ink)}
 .collage{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
 .collage img{width:100%;height:150px;object-fit:cover;border-radius:12px;border:3px solid var(--c)}
@@ -37,9 +37,9 @@ h2{font-size:clamp(28px,4vw,40px)}
 @media(max-width:800px){.about{grid-template-columns:1fr}}
 .tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
 .tags li{background:var(--soft);border-radius:99px;padding:4px 12px;font-size:14px}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(400px,1fr));gap:22px}
 .card{--a:var(--c);background:#fff;border:3px solid var(--c);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .2s,box-shadow .2s;text-align:left;padding:0;font:inherit;color:inherit}
-.card:hover,.card:focus-visible{transform:translateY(-4px);box-shadow:6px 6px 0 var(--c)}
+.card:hover,.card:focus-visible{transform:none;box-shadow:6px 6px 0 var(--c)}
 .card img{height:200px;width:100%;object-fit:cover}
 .card .t{padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
 .card h3{font-size:24px;margin:0}.card .per{font-size:14px;color:var(--c);font-weight:500;filter:brightness(.8)}
@@ -72,19 +72,19 @@ footer{background:var(--ink);color:#e9e9e9;padding:36px 0;font-size:15px}
 .steps li::before{content:counter(s);float:right;font:700 28px var(--disp);color:var(--hl)}
 .steps b{display:block;font-family:var(--disp);font-size:19px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-bottom:26px}
-.stat{background:var(--b);color:#fff;border-radius:14px;padding:18px}
+.stat{background:var(--b);color:#fff;border-radius:0px;padding:18px}
 .stat b{display:block;font:700 clamp(28px,3.4vw,38px)/1.1 var(--disp);color:var(--hl)}
 .stat span{font-size:14px}
-.warn{background:color-mix(in srgb,var(--hl) 20%,#fff);border-left:6px solid var(--hl);padding:14px 18px;border-radius:8px}
+.warn{background:color-mix(in srgb,var(--hl) 20%,#fff);border-left:6px solid var(--hl);padding:14px 18px;border-radius:0px}
 .gal{columns:3 250px;column-gap:14px}
 .gal figure{margin:0 0 14px;break-inside:avoid;background:#fff;border:2px solid var(--soft);border-radius:12px;overflow:hidden;cursor:zoom-in}
 .gal img{width:100%}.gal figcaption{padding:8px 12px;font-size:14px}
 .pn{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:34px 0}
-.pn a{flex:1 1 260px;border:3px solid var(--c);border-radius:14px;padding:14px 18px;text-decoration:none;background:#fff;color:#14181c}
+.pn a{flex:1 1 260px;border:3px solid var(--c);border-radius:0px;padding:14px 18px;text-decoration:none;background:#fff;color:#14181c}
 .pn a:hover{background:var(--c);color:#fff}.pn small{display:block}.pn .r{text-align:right}
 #lb{position:fixed;inset:0;background:rgba(10,12,14,.92);z-index:50;display:none;flex-direction:column;align-items:center;justify-content:center;padding:20px;color:#fff}
-#lb.on{display:flex}#lb img{max-height:80vh;max-width:94vw;border-radius:8px;background:#fff}
-#lb button{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));right:18px;background:#fff;border:0;border-radius:8px;font-size:18px;padding:6px 12px;cursor:pointer}
+#lb.on{display:flex}#lb img{max-height:80vh;max-width:94vw;border-radius:0px;background:#fff}
+#lb button{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));right:18px;background:#fff;border:0;border-radius:0px;font-size:18px;padding:6px 12px;cursor:pointer}
 #lb .pv,#lb .nx{top:50%;right:auto}#lb .pv{left:14px}#lb .nx{right:14px;left:auto}
 :focus-visible{outline:3px solid var(--hl);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
@@ -133,7 +133,7 @@ let cur=null;
 function route(){const id=location.hash.slice(1)||'home';const i=D.findIndex(p=>p.id==id);
  cur=i;app.innerHTML=i<0?homePage():projPage(i);document.title=(i<0?'':D[i].n+' · ')+'Youssef Mahmoud: Engineering Capstone Portfolio';
  links.classList.remove('open');document.querySelectorAll('nav a.l').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+(i<0?'home':id)));window.scrollTo(0,0);
- app.style.opacity=0;requestAnimationFrame(()=>{app.style.transition='opacity .35s';app.style.opacity=1});}
+ app.style.opacity=0;requestAnimationFrame(()=>{app.style.transition='opacity .5s';app.style.opacity=1});}
 addEventListener('hashchange',route);route();
 let gi=0;const lb=document.getElementById('lb'),li_=document.getElementById('li'),lc=document.getElementById('lc');
 function show(k){const g=D[cur].gal;gi=(k+g.length)%g.length;li_.src=g[gi][0];li_.alt=g[gi][1];lc.textContent=g[gi][1]+' ('+(gi+1)+'/'+g.length+')';lb.classList.add('on');}
